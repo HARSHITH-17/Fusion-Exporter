@@ -1,0 +1,13 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"addin",
+	"author":	"Harshith S",
+	"description":	{
+		"":	"An intelligent Fusion 360 utility designed to automate the export of manufacturing-ready data. It identifies body geometry, material specs, and orientation to generate perfectly formatted STEP, STL, and DXF files, maintaining strict naming conventions for seamless ERP integration"
+	},
+	"version":	"",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true,
+	"iconFilename":	"AddInIcon.svg"
+}
